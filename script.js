@@ -50,7 +50,7 @@
     /* ---------------- typed text ---------------- */
     const TYPED = ['Backend Developer🛠️', 'Python Developer🐍', 'JS Developer✨', 'Telegram Bot Developer🚀👨‍💻',
         'GNU/Linux Enthusiast🐧', 'FOSS Lover🔥', 'Open Source Contributor🌐', 'AI/ML Enthusiast🤖',
-        'Flutter Enjoyer🦄', 'Cinephile🎬', 'Counter Strike Player⌨️🖱️'];
+        'Kotlin Enjoyer🦄', 'Cinephile🎬', 'Counter Strike Player⌨️🖱️'];
     const seg = window.Intl && Intl.Segmenter ? new Intl.Segmenter() : null;
     const graphemes = (s) => (seg ? Array.from(seg.segment(s), (x) => x.segment) : Array.from(s));
     function startTyped() {
